@@ -98,20 +98,25 @@
   transform: translateY(0);
 }
 
-/* Responsive Project Carousel Stage (sm, md, lg+) */
+/* Responsive Project Carousel Stage (sm, md, lg+) — 16:9 horizontal at rest */
 @media (min-width: 640px) {
   .proj-carousel-stage-desktop {
-    --proj-card-height: clamp(14rem, 26vw, 24rem);
+    --proj-card-height: clamp(11.25rem, 31.5vw, 24rem);
     padding-inline: 0;
   }
 
   .proj-center-card-desktop {
-    width: clamp(22rem, 72vw, 64rem);
+    width: calc(var(--proj-card-height) * 16 / 9);
+    height: var(--proj-card-height);
+  }
+
+  .proj-preview-box-desktop {
+    width: 100%;
     height: var(--proj-card-height);
   }
 
   .proj-side-card {
-    height: clamp(11rem, 19vw, 17rem);
+    height: calc(var(--proj-card-height) * 0.72);
   }
 
   .proj-carousel-stage-desktop.is-center-hovered {
@@ -132,6 +137,7 @@
   .proj-carousel-stage-desktop.is-center-hovered .proj-center-card-desktop {
     width: 100%;
     max-width: 100%;
+    height: var(--proj-card-height);
   }
 
   .proj-carousel-stage-desktop.is-center-hovered .proj-preview-box-desktop {
