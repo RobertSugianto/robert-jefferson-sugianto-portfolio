@@ -17,7 +17,7 @@ function Footer() {
       id="contact"
       className="relative z-20 bg-brand-navy text-light-on-primary"
     >
-      <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-xl lg:py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+      <div className="w-full px-gutter-md sm:px-gutter-lg md:px-gutter-xl lg:px-12 py-gutter-xl lg:py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
         {/* Column 1: Contact Me Form */}
         <ContactForm config={footerData} />
 
@@ -53,7 +53,7 @@ function Footer() {
 
       {/* Gold Copyright Strip */}
       <div className="bg-brand-gold text-brand-navy py-gutter-xs">
-        <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex items-center justify-center gap-gutter-md sm:gap-gutter-lg lg:gap-gutter-xl text-label-sm font-label">
+        <div className="w-full px-gutter-md sm:px-gutter-lg md:px-gutter-xl lg:px-12 flex items-center justify-center gap-gutter-md sm:gap-gutter-lg lg:gap-gutter-xl text-label-sm font-label">
           <span>{footerData.copyright}</span>
           <span className="tabular-nums">{footerData.version}</span>
         </div>

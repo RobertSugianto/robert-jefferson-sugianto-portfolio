@@ -43,7 +43,7 @@ function ProjectCarousel({ projects }) {
             type="button"
             onClick={handlePrev}
             aria-label={`Move previous project (${prevProject.title}) to center`}
-            className="proj-side-card relative w-64 md:w-80 lg:w-full lg:max-w-lg shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
+            className="proj-side-card relative shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
           >
             <Icon
               name={prevProject.icon}
@@ -125,7 +125,7 @@ function ProjectCarousel({ projects }) {
             type="button"
             onClick={handleNext}
             aria-label={`Move next project (${nextProject.title}) to center`}
-            className="proj-side-card relative w-64 md:w-80 lg:w-full lg:max-w-lg shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
+            className="proj-side-card relative shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
           >
             <Icon
               name={nextProject.icon}

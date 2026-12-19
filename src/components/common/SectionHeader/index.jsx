@@ -4,7 +4,7 @@ function SectionHeader({ title, className }) {
   return (
     <div
       className={cn(
-        'max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl mb-gutter-md sm:mb-gutter-lg lg:mb-gutter-xl flex items-center gap-gutter-sm sm:gap-gutter-md',
+        'w-full px-gutter-md sm:px-gutter-lg md:px-gutter-xl lg:px-12 mb-gutter-md sm:mb-gutter-lg lg:mb-gutter-xl flex items-center gap-gutter-sm sm:gap-gutter-md',
         className
       )}
     >

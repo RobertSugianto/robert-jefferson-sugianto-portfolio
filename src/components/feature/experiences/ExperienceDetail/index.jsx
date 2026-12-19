@@ -10,7 +10,7 @@ function ExperienceDetail({ role, detailInnerRef }) {
   const galleryKeys = role.gallery || ['exp1', 'exp2', 'exp3'];
 
   return (
-    <div className="md:col-span-7 lg:col-span-8 rounded-lg bg-light-surface-container-highest dark:bg-dark-surface-container p-gutter-md sm:p-gutter-lg lg:p-gutter-xl flex flex-col justify-between overflow-hidden md:min-h-[340px] lg:min-h-[420px]">
+    <div className="md:col-span-7 lg:col-span-8 rounded-lg bg-light-surface-container-highest dark:bg-dark-surface-container p-gutter-md sm:p-gutter-lg lg:p-gutter-xl flex flex-col justify-between overflow-hidden md:min-h-[21.25rem] lg:min-h-[26.25rem]">
       <div
         id="exp-detail-inner"
         ref={detailInnerRef}

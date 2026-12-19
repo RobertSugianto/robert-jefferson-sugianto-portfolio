@@ -3,14 +3,14 @@ import cn from '@utils/cn';
 
 function AboutDetails({ data }) {
   return (
-    <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-16 grid grid-cols-1 md:grid-cols-12 gap-gutter-lg sm:gap-gutter-xl lg:gap-16 items-center">
+    <div className="w-full px-gutter-md sm:px-gutter-lg md:px-gutter-xl lg:px-16 grid grid-cols-1 md:grid-cols-12 gap-gutter-lg sm:gap-gutter-xl lg:gap-16 items-center">
       {/* Formal Portrait with 2px brand-gold border (on top on Phone/sm, right column on Tablet/Desktop) */}
       <div className="order-1 md:order-2 md:col-span-5 flex justify-center md:justify-end">
         <div className="overflow-hidden rounded-lg border-2 border-brand-gold p-gutter-xs bg-light-surface-container-lowest dark:bg-dark-surface-container transition-transform duration-card-hover ease-card-hover hover:scale-105">
           <img
             src={formalPhoto}
             alt="Robert Jefferson Sugianto Formal Portrait"
-            className="w-52 h-64 sm:w-60 sm:h-76 md:w-56 md:h-72 lg:w-72 lg:h-96 object-cover rounded"
+            className="w-52 h-64 sm:w-60 sm:h-76 md:w-60 md:h-80 lg:w-76 lg:h-[25rem] object-cover rounded"
           />
         </div>
       </div>

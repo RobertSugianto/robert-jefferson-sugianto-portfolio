@@ -45,7 +45,7 @@ function Experiences() {
     >
       <SectionHeader title="Experiences" />
 
-      <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-lg">
+      <div className="w-full px-gutter-md sm:px-gutter-lg md:px-gutter-xl lg:px-12 flex flex-col gap-gutter-md lg:gap-gutter-lg">
         <ExperienceTabs
           companies={experiencesData}
           activeCompanyIndex={activeCompanyIndex}

@@ -22,7 +22,7 @@ function Header({ isDark, onToggleDarkMode }) {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-light-surface/95 dark:bg-dark-surface/95 backdrop-blur-md border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
-      <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl h-20 lg:h-24 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md lg:gap-gutter-lg">
+      <div className="w-full px-gutter-md sm:px-gutter-lg md:px-gutter-xl lg:px-12 h-20 lg:h-24 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md lg:gap-gutter-lg">
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, '#home')}
