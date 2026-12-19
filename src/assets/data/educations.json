@@ -1,0 +1,18 @@
+[
+  {
+    "id": "binus",
+    "period": "2023 - Present",
+    "institution": "Bina Nusantara University",
+    "program": "Bachelor of Computer Science (S.Kom)",
+    "gpa": "GPA: 3.81/4.00",
+    "side": "right"
+  },
+  {
+    "id": "budi-utama",
+    "period": "2020 - 2023",
+    "institution": "Budi Utama Senior High School",
+    "program": "Natural Science and Math",
+    "gpa": null,
+    "side": "left"
+  }
+]

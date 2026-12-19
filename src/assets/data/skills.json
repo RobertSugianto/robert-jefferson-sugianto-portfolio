@@ -1,0 +1,32 @@
+[
+  {
+    "id": "react-ts",
+    "title": "React.js & TypeScript",
+    "category": "Frontend Architecture",
+    "icon": "codeBlocks"
+  },
+  {
+    "id": "aspnet-core",
+    "title": "ASP.NET Core",
+    "category": "Backend & REST APIs",
+    "icon": "server"
+  },
+  {
+    "id": "postgresql",
+    "title": "PostgreSQL",
+    "category": "Relational Modeling",
+    "icon": "database"
+  },
+  {
+    "id": "tailwind-css",
+    "title": "Tailwind CSS",
+    "category": "Responsive UI Systems",
+    "icon": "palette"
+  },
+  {
+    "id": "team-leadership",
+    "title": "Team Leadership",
+    "category": "Multi-Campus Ops",
+    "icon": "groups"
+  }
+]

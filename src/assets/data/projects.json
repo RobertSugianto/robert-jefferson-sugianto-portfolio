@@ -1,0 +1,74 @@
+[
+  {
+    "id": "enterprise-task-portal",
+    "tag": "Full-Stack Web App",
+    "title": "Enterprise Task & Workflow Portal",
+    "stack": "ASP.NET • React • PostgreSQL",
+    "summary": "Streamlined multi-campus operations for 300+ members with real-time reporting.",
+    "description": "Engineered a full-stack internal portal using ASP.NET Core, React.js, and PostgreSQL, streamlining multi-campus workflows for 300+ organization members across 7 regions.",
+    "icon": "deployedCode",
+    "primaryAction": {
+      "label": "Explore More",
+      "href": "#projects"
+    },
+    "secondaryAction": {
+      "label": "Explore More",
+      "mobileLabel": "Live Demo",
+      "href": "#projects"
+    }
+  },
+  {
+    "id": "telematics-fleet-dashboard",
+    "tag": "Internship Delivery",
+    "title": "Telematics Asset & Fleet Dashboard",
+    "stack": "React.js • .NET Web API • SQL",
+    "summary": "High-throughput telemetry dashboard built during software engineering internship.",
+    "description": "Developed responsive data tables, live status filters, and role-based access views at Mitra Solusi Telematika, cutting query turnaround time and improving operator clarity.",
+    "icon": "deployedCode",
+    "primaryAction": {
+      "label": "Explore More",
+      "href": "#projects"
+    },
+    "secondaryAction": {
+      "label": "Explore More",
+      "mobileLabel": "Live Demo",
+      "href": "#projects"
+    }
+  },
+  {
+    "id": "event-budget-tracker",
+    "tag": "Finance & Event Ops",
+    "title": "Event Budget & Audit Tracker",
+    "stack": "TypeScript • Tailwind • PostgreSQL",
+    "summary": "Financial reconciliation tool achieving 99% actual data accuracy.",
+    "description": "Designed structured expense/income ledgers and automated variance alerts for multi-division campus events, maintaining strict budget compliance.",
+    "icon": "deployedCode",
+    "primaryAction": {
+      "label": "Explore More",
+      "href": "#projects"
+    },
+    "secondaryAction": {
+      "label": "Explore More",
+      "mobileLabel": "Live Demo",
+      "href": "#projects"
+    }
+  },
+  {
+    "id": "interactive-portfolio-v2",
+    "tag": "Design Engineering",
+    "title": "Interactive Portfolio v2.0",
+    "stack": "HTML • Tailwind CSS • Motion",
+    "summary": "Responsive editorial portfolio with parallax blur and directional transitions.",
+    "description": "Translated a custom Figma design system into a responsive multi-viewport prototype featuring dark mode, marquee skills, and directional timeline swipes.",
+    "icon": "deployedCode",
+    "primaryAction": {
+      "label": "Explore More",
+      "href": "#projects"
+    },
+    "secondaryAction": {
+      "label": "Explore More",
+      "mobileLabel": "Live Demo",
+      "href": "#projects"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "formTitle": "Contact Me",
+  "fields": [
+    {
+      "id": "email",
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "placeholder": "Email",
+      "required": true
+    },
+    {
+      "id": "subject",
+      "name": "subject",
+      "label": "Subject",
+      "type": "text",
+      "placeholder": "Subject",
+      "required": true
+    },
+    {
+      "id": "message",
+      "name": "message",
+      "label": "Message",
+      "type": "textarea",
+      "placeholder": "Message",
+      "rows": 3,
+      "required": true
+    }
+  ],
+  "submitLabel": "Send Message",
+  "recipientEmail": "robertjefferson2945@gmail.com",
+  "copyright": "© 2025 Robert Jefferson Sugianto",
+  "version": "Version 2.0.0"
+}

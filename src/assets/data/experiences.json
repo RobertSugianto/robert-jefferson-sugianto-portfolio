@@ -1,0 +1,104 @@
+[
+  {
+    "id": "kmk",
+    "company": "Keluarga Mahasiswa Katolik",
+    "type": "Organization Experience",
+    "shortType": "Organization",
+    "roles": [
+      {
+        "id": "sertijab-2026",
+        "title": "Event Treasurer @SERTIJAB 2026",
+        "detailTitle": "Event Treasurer @Serah Terima Jabatan 2026",
+        "date": "Oct 2025 - Jan 2026",
+        "description": "Collaborated with the various divisions involved in the event to plan for the necessary requirements. Kept notes on expenses and incomes, achieving 99% actual data. Maintained expenses in accordance with a predetermined budget. Helped the event chairperson to supervise the event preparation.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "trpm-2025",
+        "title": "Event Secretary @ TRPM 2025",
+        "date": "Aug 2025 - Sept 2025",
+        "description": "Managed official correspondence, meeting minutes, and cross-division documentation timelines to keep event preparation on schedule.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "ldkcp-2025",
+        "title": "Event Treasurer @ LDK-CP 2025",
+        "date": "Mar 2025 - May 2025",
+        "description": "Planned event cashflow, tracked division reimbursements, and delivered transparent post-event financial reports.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "gm-hrd",
+        "title": "General Manager of Human Resource and Development",
+        "date": "Jan 2025 - Jan 2026",
+        "description": "Directed multi-campus HRD strategy across 7 regions, streamlining onboarding and workflows for 300+ organization members.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "hrd-coord-alsut",
+        "title": "Human Resource and Development Coordinator @Alam Sutera",
+        "date": "Jan 2025 - Jan 2026",
+        "description": "Coordinated regional activist development programs, performance check-ins, and internal leadership workshops.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "hrd-activist-alsut",
+        "title": "Human Resource and Development Activist @Alam Sutera",
+        "date": "Jan 2024 - Jan 2025",
+        "description": "Supported recruitment drives, member engagement sessions, and campus-wide organizational bonding initiatives.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "danus-appreciation-star",
+        "title": "Danus Staff @Appreciation Star 2024",
+        "date": "Jan 2024 - Jan 2025",
+        "description": "Executed fundraising campaigns and vendor partnerships to support annual appreciation event budgets.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      }
+    ]
+  },
+  {
+    "id": "mst",
+    "company": "Mitra Solusi Telematika",
+    "type": "Work Experience",
+    "shortType": "Work",
+    "roles": [
+      {
+        "id": "swe-intern",
+        "title": "Software Engineer Intern @Mitra Solusi Telematika",
+        "date": "Feb 2025 - Aug 2025",
+        "description": "Built full-stack web features using ASP.NET, React.js, and PostgreSQL, improving system performance and delivering production-ready modules.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "api-db-opt",
+        "title": "API & Database Optimization",
+        "date": "Apr 2025 - Jul 2025",
+        "description": "Refactored SQL queries and REST endpoints to reduce response latency across high-traffic operational views.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      }
+    ]
+  },
+  {
+    "id": "bslc",
+    "company": "Binus Student Learning",
+    "type": "Leadership Experience",
+    "shortType": "Leadership",
+    "roles": [
+      {
+        "id": "peer-mentor",
+        "title": "Peer Mentor & Study Coordinator",
+        "date": "2024 - 2025",
+        "description": "Guided computer science freshmen through algorithms, data structures, and full-stack project architecture.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      },
+      {
+        "id": "workshop-speaker",
+        "title": "Workshop Speaker — Modern Web Stack",
+        "date": "2024",
+        "description": "Led hands-on sessions covering React component patterns, PostgreSQL schema design, and Git workflows.",
+        "gallery": ["exp1", "exp2", "exp3"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "title": "PORTFOLIO",
+  "role": "Software Developer",
+  "tagline": "Crafting fast, reliable web apps through hands-on product delivery and leadership",
+  "actions": [
+    {
+      "id": "resume",
+      "label": "View Resume",
+      "href": "#about",
+      "icon": "resume",
+      "variant": "gold",
+      "external": false
+    },
+    {
+      "id": "github",
+      "label": "GitHub Profile",
+      "href": "https://github.com",
+      "icon": "code",
+      "variant": "neutral",
+      "external": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn Profile",
+      "href": "https://linkedin.com",
+      "icon": "briefcase",
+      "variant": "secondary",
+      "external": true
+    }
+  ]
+}

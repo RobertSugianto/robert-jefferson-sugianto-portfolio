@@ -1,0 +1,12 @@
+{
+  "greetingPrefix": "Hello, I am",
+  "highlightName": "Robert",
+  "bio": "Final-year Computer Science student (GPA 3.81/4.00) pursuing Software Engineering roles, with hands-on internship experience building full-stack web applications using ASP.NET, React.js, and PostgreSQL. Focused on delivering reliable, user-ready features and improving system performance in real-world environments. Combines solid technical execution with proven leadership managing multi-campus teams across 7 regions and streamlining workflows for 300+ organization members.",
+  "details": [
+    { "label": "Name", "value": "Robert Jefferson Sugianto" },
+    { "label": "Age", "value": "21", "tabular": true },
+    { "label": "Address", "value": "Jakarta, Indonesia" },
+    { "label": "Phone Number", "mobileLabel": "Phone", "value": "+62 811 2675 466", "tabular": true },
+    { "label": "Email", "value": "robertjefferson2945@gmail.com", "breakAllOnMobile": true }
+  ]
+}
