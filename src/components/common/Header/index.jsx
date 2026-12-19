@@ -22,7 +22,7 @@ function Header({ isDark, onToggleDarkMode }) {
           <img
             src={logoHeader}
             alt="Robert Jefferson Sugianto Logo"
-            className="h-12 md:h-14 lg:h-16 w-auto object-contain rounded-sm dark:brightness-0 dark:invert"
+            className="h-32 md:h-22 lg:h-32 w-auto object-contain rounded-sm dark:brightness-0 dark:invert"
           />
         </a>
 
@@ -34,7 +34,7 @@ function Header({ isDark, onToggleDarkMode }) {
             <a
               key={item.id}
               href={item.href}
-              className="font-label text-label-sm lg:text-label-md text-light-on-surface dark:text-dark-on-surface hover:text-light-secondary dark:hover:text-dark-secondary transition-colors"
+              className="font-label text-label-xs lg:text-label-md text-light-on-surface dark:text-dark-on-surface hover:text-light-secondary dark:hover:text-dark-secondary transition-colors"
             >
               {item.label}
             </a>

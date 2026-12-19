@@ -36,7 +36,7 @@ function Footer() {
             <img
               src={logoFooter}
               alt="Robert Jefferson Sugianto Monogram"
-              className="w-36 md:w-48 lg:w-64 h-auto rounded object-contain"
+              className="w-44 md:w-48 lg:w-64 h-auto rounded object-contain"
             />
           </div>
         </div>

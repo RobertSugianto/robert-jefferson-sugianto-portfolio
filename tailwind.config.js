@@ -110,6 +110,7 @@ export default {
         'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
         'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
         'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-xs': ['10px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }]
       },
       transitionDuration: {
         'state-change': '180ms',
