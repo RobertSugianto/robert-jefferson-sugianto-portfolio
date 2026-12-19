@@ -6,7 +6,7 @@ function About() {
   return (
     <section
       id="about"
-      className="relative z-20 bg-light-surface dark:bg-dark-surface py-gutter-xl md:py-section lg:py-24"
+      className="relative z-20 bg-light-surface dark:bg-dark-surface py-gutter-xl sm:py-section lg:py-24"
     >
       <SectionHeader title="About Me" />
       <AboutDetails data={aboutData} />

@@ -7,7 +7,7 @@ function Projects({ projectsSectionRef }) {
     <section
       id="projects"
       ref={projectsSectionRef}
-      className="relative z-10 bg-light-surface/75 dark:bg-dark-surface/80 backdrop-blur-md py-gutter-xl md:py-section lg:pt-gutter-xl lg:pb-section border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30"
+      className="relative z-10 bg-light-surface/75 dark:bg-dark-surface/80 backdrop-blur-md py-gutter-xl sm:py-section lg:pt-gutter-xl lg:pb-section border-t border-light-outline-variant/30 dark:border-dark-outline-variant/30"
     >
       <SectionHeader title="Projects" />
       <ProjectCarousel projects={projectsData} />

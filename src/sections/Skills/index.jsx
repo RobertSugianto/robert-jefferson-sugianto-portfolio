@@ -10,7 +10,7 @@ function Skills() {
   return (
     <section
       id="skills"
-      className="relative z-20 bg-light-surface dark:bg-dark-surface py-gutter-xl md:py-section"
+      className="relative z-20 bg-light-surface dark:bg-dark-surface py-gutter-xl sm:py-section"
     >
       <SectionHeader title="Skills" />
 
@@ -21,11 +21,11 @@ function Skills() {
         title="Hover or click to pause"
         onClick={() => setIsPaused((prev) => !prev)}
         className={cn(
-          'skill-carousel overflow-hidden w-full py-gutter-xs lg:py-gutter-sm cursor-pointer',
+          'skill-carousel overflow-hidden w-full py-gutter-xs sm:py-gutter-sm cursor-pointer',
           isPaused && 'is-paused'
         )}
       >
-        <div className="skill-track gap-gutter-sm md:gap-gutter-md lg:gap-gutter-lg pr-gutter-sm md:pr-gutter-md lg:pr-gutter-lg">
+        <div className="skill-track gap-gutter-sm sm:gap-gutter-md lg:gap-gutter-lg pr-gutter-sm sm:pr-gutter-md lg:pr-gutter-lg">
           {/* Set 1 */}
           {skillsData.map((skill) => (
             <SkillCard key={skill.id} skill={skill} />

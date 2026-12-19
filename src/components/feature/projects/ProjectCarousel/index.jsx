@@ -28,12 +28,12 @@ function ProjectCarousel({ projects }) {
 
   return (
     <>
-      {/* Desktop & Tablet 3-Card Stage */}
-      <div className="hidden md:block w-full overflow-hidden py-gutter-xs lg:py-gutter-sm">
+      {/* Small, Tablet & Desktop 3-Card Stage */}
+      <div className="hidden sm:block w-full overflow-hidden py-gutter-xs md:py-gutter-sm">
         <div
           id="proj-carousel-stage"
           className={cn(
-            'proj-carousel-stage-desktop flex items-center justify-center gap-gutter-sm lg:gap-gutter-md transition-all duration-card-hover',
+            'proj-carousel-stage-desktop w-full flex items-center justify-center gap-gutter-sm md:gap-gutter-md transition-all duration-card-hover',
             isCenterHovered && 'is-center-hovered'
           )}
         >
@@ -43,17 +43,17 @@ function ProjectCarousel({ projects }) {
             type="button"
             onClick={handlePrev}
             aria-label={`Move previous project (${prevProject.title}) to center`}
-            className="proj-side-card relative w-80 lg:w-full lg:max-w-lg aspect-video lg:aspect-auto lg:h-64 shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
+            className="proj-side-card relative w-64 md:w-80 lg:w-full lg:max-w-lg shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
           >
             <Icon
               name={prevProject.icon}
-              className="w-10 h-10 lg:w-12 lg:h-12 text-brand-navy dark:text-dark-on-primary-container"
+              className="w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12 text-brand-navy dark:text-dark-on-primary-container"
               aria-hidden="true"
             />
             <span aria-hidden="true" className="absolute inset-0 bg-brand-navy/65" />
           </button>
 
-          {/* Center Featured Project Card */}
+          {/* Center Featured Project Card (widens leaving only padding on hover) */}
           <div
             id="proj-center-card"
             onMouseEnter={() => setIsCenterHovered(true)}
@@ -63,16 +63,16 @@ function ProjectCarousel({ projects }) {
                 setIsCenterHovered((prev) => !prev);
               }
             }}
-            className="proj-center-card-desktop relative w-full max-w-2xl lg:max-w-5xl shrink-0 rounded-lg overflow-hidden bg-transparent border-0 flex items-center gap-gutter-lg lg:gap-gutter-xl transition-all duration-card-hover cursor-pointer"
+            className="proj-center-card-desktop relative shrink-0 rounded-lg overflow-hidden bg-transparent border-0 flex items-center gap-gutter-md md:gap-gutter-lg lg:gap-gutter-xl transition-all duration-card-hover cursor-pointer"
           >
             {/* Cyan Preview Box: full card at rest with no text, 1:1 square on hover */}
             <div
               id="proj-preview-box"
-              className="proj-preview-box-desktop relative z-10 w-full h-full shrink-0 rounded-lg bg-brand-cyan/90 dark:bg-dark-primary-container p-gutter-lg lg:p-gutter-xl flex items-center justify-center transition-all duration-card-hover"
+              className="proj-preview-box-desktop relative z-10 w-full h-full shrink-0 rounded-lg bg-brand-cyan/90 dark:bg-dark-primary-container p-gutter-md md:p-gutter-lg lg:p-gutter-xl flex items-center justify-center transition-all duration-card-hover"
             >
               <Icon
                 name={activeProject.icon}
-                className="w-12 h-12 lg:w-20 lg:h-20 text-brand-navy dark:text-dark-on-primary-container"
+                className="w-10 h-10 md:w-12 md:h-12 lg:w-20 lg:h-20 text-brand-navy dark:text-dark-on-primary-container"
                 aria-hidden="true"
               />
             </div>
@@ -80,7 +80,7 @@ function ProjectCarousel({ projects }) {
             {/* Right-side Hover Details over Blurred Parallax */}
             <div
               id="proj-hover-details"
-              className="proj-hover-details-desktop flex-1 min-w-0 py-gutter-md lg:py-gutter-lg flex flex-col justify-center gap-gutter-sm lg:gap-gutter-md opacity-0 translate-x-4 lg:translate-x-6 pointer-events-none transition-all duration-card-hover"
+              className="proj-hover-details-desktop flex-1 min-w-0 py-gutter-sm md:py-gutter-md lg:py-gutter-lg flex flex-col justify-center gap-gutter-xs md:gap-gutter-sm lg:gap-gutter-md opacity-0 translate-x-4 lg:translate-x-6 pointer-events-none transition-all duration-card-hover"
             >
               <p
                 id="proj-stack-hover"
@@ -90,7 +90,7 @@ function ProjectCarousel({ projects }) {
               </p>
               <h3
                 id="proj-title-hover"
-                className="font-display text-title-lg lg:text-headline-md text-light-primary dark:text-dark-primary"
+                className="font-display text-title-md md:text-title-lg lg:text-headline-md text-light-primary dark:text-dark-primary"
               >
                 {activeProject.title}
               </h3>
@@ -125,18 +125,18 @@ function ProjectCarousel({ projects }) {
             type="button"
             onClick={handleNext}
             aria-label={`Move next project (${nextProject.title}) to center`}
-            className="proj-side-card relative w-80 lg:w-full lg:max-w-lg aspect-video lg:aspect-auto lg:h-64 shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
+            className="proj-side-card relative w-64 md:w-80 lg:w-full lg:max-w-lg shrink-0 rounded-lg overflow-hidden bg-brand-cyan/90 dark:bg-dark-primary-container flex items-center justify-center transition-all duration-card-hover hover:brightness-110 cursor-pointer"
           >
             <Icon
               name={nextProject.icon}
-              className="w-10 h-10 lg:w-12 lg:h-12 text-brand-navy dark:text-dark-on-primary-container"
+              className="w-8 h-8 md:w-10 md:h-10 lg:w-12 lg:h-12 text-brand-navy dark:text-dark-on-primary-container"
               aria-hidden="true"
             />
             <span aria-hidden="true" className="absolute inset-0 bg-brand-navy/65" />
           </button>
         </div>
 
-        {/* Desktop & Tablet Pagination Dots */}
+        {/* Pagination Dots */}
         <div
           id="proj-dots"
           className="flex items-center justify-center gap-gutter-sm mt-gutter-md lg:mt-gutter-lg"
@@ -160,7 +160,7 @@ function ProjectCarousel({ projects }) {
       </div>
 
       {/* Phone Single-Card Carousel */}
-      <div className="md:hidden px-gutter-md flex flex-col gap-gutter-md">
+      <div className="sm:hidden px-gutter-md flex flex-col gap-gutter-md">
         <div className="w-full">
           <div
             onMouseEnter={() => setIsMobileExpanded(true)}

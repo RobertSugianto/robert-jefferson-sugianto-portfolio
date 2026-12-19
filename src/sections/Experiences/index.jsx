@@ -41,11 +41,11 @@ function Experiences() {
   return (
     <section
       id="experiences"
-      className="relative z-20 bg-light-surface dark:bg-dark-surface py-gutter-xl md:py-section"
+      className="relative z-20 bg-light-surface dark:bg-dark-surface py-gutter-xl sm:py-section"
     >
       <SectionHeader title="Experiences" />
 
-      <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-lg">
+      <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-md lg:gap-gutter-lg">
         <ExperienceTabs
           companies={experiencesData}
           activeCompanyIndex={activeCompanyIndex}
@@ -56,7 +56,7 @@ function Experiences() {
         <div
           id="exp-split-container"
           ref={splitContainerRef}
-          className="grid grid-cols-1 md:grid-cols-12 gap-gutter-md lg:gap-gutter-lg overflow-hidden"
+          className="grid grid-cols-1 md:grid-cols-12 gap-gutter-md sm:gap-gutter-lg overflow-hidden"
         >
           <ExperienceTimeline
             roles={activeRoles}

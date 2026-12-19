@@ -2,7 +2,7 @@ import cn from '@utils/cn';
 
 function ExperienceTabs({ companies, activeCompanyIndex, onSelectCompany }) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-xs md:gap-gutter-sm lg:gap-gutter-md">
+    <div className="grid grid-cols-1 sm:grid-cols-3 gap-gutter-xs sm:gap-gutter-sm lg:gap-gutter-md">
       {companies.map((item, idx) => {
         const isActive = idx === activeCompanyIndex;
         return (
@@ -22,8 +22,8 @@ function ExperienceTabs({ companies, activeCompanyIndex, onSelectCompany }) {
               {item.company}
             </p>
             <p className="font-body text-label-sm lg:text-body-sm text-light-secondary-container">
-              <span className="md:inline lg:hidden">{item.shortType || item.type}</span>
-              <span className="inline md:hidden lg:inline">{item.type}</span>
+              <span className="sm:inline lg:hidden">{item.shortType || item.type}</span>
+              <span className="inline sm:hidden lg:inline">{item.type}</span>
             </p>
           </button>
         );

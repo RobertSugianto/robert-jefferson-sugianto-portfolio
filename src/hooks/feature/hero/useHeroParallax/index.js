@@ -10,12 +10,18 @@ export function useHeroParallax(heroLayerRef, projectsSectionRef) {
       const projectSection = projectsSectionRef.current;
       if (!heroLayer || !projectSection) return;
 
-      const projRect = projectSection.getBoundingClientRect();
-      const viewportHeight = window.innerHeight || 1;
-      const progress = Math.min(
-        1,
-        Math.max(0, (viewportHeight - projRect.top) / (viewportHeight * 0.7))
-      );
+      const scrollY = window.scrollY || window.pageYOffset || 0;
+
+      // Always keep hero sharp when at the very top (fixes tablet/phone stuck blur)
+      if (scrollY <= 4) {
+        heroLayer.style.filter = 'none';
+        heroLayer.style.transform = 'scale(1)';
+        return;
+      }
+
+      const heroHeight = heroLayer.offsetHeight || 1;
+      const endScroll = Math.max(heroHeight * 0.75, 280);
+      const progress = Math.min(1, Math.max(0, scrollY / endScroll));
 
       const maxBlur = window.innerWidth < 768 ? 8 : 10;
       const blurPx = (progress * maxBlur).toFixed(1);

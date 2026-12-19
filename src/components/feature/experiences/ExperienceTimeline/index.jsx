@@ -2,10 +2,10 @@ import cn from '@utils/cn';
 
 function ExperienceTimeline({ roles, activeRoleIndex, onSelectRole }) {
   return (
-    <div className="md:col-span-5 lg:col-span-4 rounded-lg bg-light-surface-container-highest dark:bg-dark-surface-container p-gutter-md lg:p-gutter-lg">
+    <div className="md:col-span-5 lg:col-span-4 rounded-lg bg-light-surface-container-highest dark:bg-dark-surface-container p-gutter-md sm:p-gutter-lg md:p-gutter-md lg:p-gutter-lg">
       <div
         id="exp-timeline-list"
-        className="relative flex flex-col gap-gutter-xs lg:gap-gutter-sm"
+        className="relative flex flex-col gap-gutter-xs sm:gap-gutter-sm"
       >
         {roles.length > 1 && (
           <span

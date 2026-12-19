@@ -58,17 +58,17 @@ function EducationItem({ education }) {
         )}
       </div>
 
-      {/* Phone Left-Rail Row */}
-      <div className="md:hidden flex items-start gap-gutter-md">
-        <span className="w-4 h-4 rounded-full bg-light-primary dark:bg-dark-primary border-2 border-light-surface dark:border-dark-surface shrink-0 mt-gutter-xs" />
+      {/* Phone & Small Left-Rail Row */}
+      <div className="md:hidden flex items-start gap-gutter-md sm:gap-gutter-lg">
+        <span className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-light-primary dark:bg-dark-primary border-2 border-light-surface dark:border-dark-surface shrink-0 mt-gutter-xs" />
         <div>
-          <span className="font-label text-label-sm text-light-secondary dark:text-dark-secondary tabular-nums">
+          <span className="font-label text-label-sm sm:text-label-md text-light-secondary dark:text-dark-secondary tabular-nums">
             {education.period}
           </span>
-          <h3 className="font-headline text-title-md text-light-primary dark:text-dark-primary">
+          <h3 className="font-headline text-title-md sm:text-title-lg text-light-primary dark:text-dark-primary">
             {education.institution}
           </h3>
-          <p className="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <p className="font-body text-body-sm sm:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
             {education.program}
             {education.gpa ? ` • ${education.gpa}` : ''}
           </p>

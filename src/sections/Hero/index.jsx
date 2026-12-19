@@ -11,7 +11,7 @@ function Hero({ heroLayerRef }) {
       <div
         id="hero-parallax-layer"
         ref={heroLayerRef}
-        className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg lg:px-gutter-xl py-gutter-lg md:py-gutter-xl transition-[filter,transform,opacity] duration-state-change will-change-[filter,transform]"
+        className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-lg sm:py-gutter-xl transition-[filter,transform,opacity] duration-state-change will-change-[filter,transform]"
       >
         {/* Tablet & Desktop 12-Column Split */}
         <div className="hidden md:grid grid-cols-12 items-center gap-gutter-lg lg:gap-gutter-xl min-h-[540px] lg:min-h-[760px]">
@@ -42,21 +42,21 @@ function Hero({ heroLayerRef }) {
           </div>
         </div>
 
-        {/* Phone Centered Stack */}
-        <div className="md:hidden flex flex-col items-center text-center gap-gutter-md">
-          <h1 className="font-display text-display-xl-mobile tracking-tight text-light-primary dark:text-dark-primary select-none">
+        {/* Phone & Small Centered Stack */}
+        <div className="md:hidden flex flex-col items-center text-center gap-gutter-md sm:gap-gutter-lg">
+          <h1 className="font-display text-display-xl-mobile sm:text-display-lg tracking-tight text-light-primary dark:text-dark-primary select-none">
             {heroData.title}
           </h1>
-          <p className="font-headline text-headline-lg-mobile text-light-secondary dark:text-dark-secondary">
+          <p className="font-headline text-headline-lg-mobile sm:text-headline-md text-light-secondary dark:text-dark-secondary">
             {heroData.role}
           </p>
-          <p className="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty max-w-xs">
+          <p className="font-body text-body-sm sm:text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty max-w-xs sm:max-w-md">
             {heroData.tagline}
           </p>
           <img
             src={heroPhoto}
             alt="Robert Jefferson Sugianto"
-            className="w-56 h-auto object-contain rounded-lg"
+            className="w-56 sm:w-64 h-auto object-contain rounded-lg"
           />
           <HeroActions actions={heroData.actions} />
         </div>

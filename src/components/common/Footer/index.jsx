@@ -4,17 +4,25 @@ import { logoFooter } from '@assets/images';
 import ContactForm from '@components/feature/contact/ContactForm';
 
 function Footer() {
+  const handleNavClick = (e, href) => {
+    if (href === '#home') {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.history.replaceState(null, '', '#home');
+    }
+  };
+
   return (
     <footer
       id="contact"
       className="relative z-20 bg-brand-navy text-light-on-primary"
     >
-      <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg lg:px-gutter-xl py-gutter-xl lg:py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
+      <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl py-gutter-xl lg:py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
         {/* Column 1: Contact Me Form */}
         <ContactForm config={footerData} />
 
         {/* Mobile Bottom Row / Tablet & Desktop Columns 2 & 3 */}
-        <div className="md:contents flex items-center justify-between gap-gutter-md">
+        <div className="md:contents flex items-center justify-between gap-gutter-md sm:gap-gutter-lg">
           {/* Column 2: Centered Navigation Links */}
           <nav
             aria-label="Footer Navigation"
@@ -24,7 +32,8 @@ function Footer() {
               <a
                 key={item.id}
                 href={item.href}
-                className="font-body text-label-sm md:text-body-sm text-light-secondary-container hover:text-light-on-primary transition-colors"
+                onClick={(e) => handleNavClick(e, item.href)}
+                className="font-body text-label-sm sm:text-body-sm text-light-secondary-container hover:text-light-on-primary transition-colors"
               >
                 {item.label}
               </a>
@@ -36,7 +45,7 @@ function Footer() {
             <img
               src={logoFooter}
               alt="Robert Jefferson Sugianto Monogram"
-              className="w-44 md:w-48 lg:w-64 h-auto rounded object-contain"
+              className="w-44 sm:w-48 md:w-48 lg:w-64 h-auto rounded object-contain"
             />
           </div>
         </div>
@@ -44,7 +53,7 @@ function Footer() {
 
       {/* Gold Copyright Strip */}
       <div className="bg-brand-gold text-brand-navy py-gutter-xs">
-        <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg lg:px-gutter-xl flex items-center justify-center gap-gutter-lg lg:gap-gutter-xl text-label-sm font-label">
+        <div className="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl flex items-center justify-center gap-gutter-md sm:gap-gutter-lg lg:gap-gutter-xl text-label-sm font-label">
           <span>{footerData.copyright}</span>
           <span className="tabular-nums">{footerData.version}</span>
         </div>
